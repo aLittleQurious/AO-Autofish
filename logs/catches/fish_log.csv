@@ -1,0 +1,29 @@
+timestamp,event_type,fish_count,time_since_last_catch,scans_since_last,catch_type,catch_name
+2025-07-28 23:26:36,catch,2,,68,fish_caught.png,,You Caught Small Anglerish
+2025-07-28 23:29:27,catch,4,,56,fish_caught.png,,Northern Cod
+2025-07-28 23:31:12,catch,6,,26,fish_caught.png,,Small Seahorse
+2025-07-28 23:31:52,catch,8,,56,fish_caught.png,,Giant Northern Eerie
+2025-07-28 23:34:18,catch,10,,34,fish_caught.png,,Biter Fh
+2025-07-28 23:35:18,catch,12,,82,fish_caught.png,,
+2025-07-28 23:36:18,catch,14,,136,treasure_caught.png,,Lapis Lazuli
+2025-07-28 23:37:03,catch,16,,165,None,,
+2025-07-28 23:41:10,catch,18,,38,fish_caught.png,,Anchovy
+2025-07-28 23:42:51,catch,20,,134,treasure_caught.png,,Sunken Element A
+2025-07-28 23:44:51,catch,22,,58,fish_caught.png,,Small Northern Cod
+2025-07-28 23:45:55,catch,24,,110,fish_caught.png,,Seahorse
+2025-07-28 23:46:54,catch,26,,162,fish_caught.png,,Cold Lamprey
+2025-07-28 23:47:56,catch,28,,212,treasure_caught.png,,Wooden Greatclub
+2025-07-28 23:49:15,catch,30,,282,treasure_caught.png,,Larimar ,
+2025-07-28 23:50:01,catch,32,,320,fish_caught.png,,Small Cold Lamprey
+2025-07-28 23:50:58,catch,34,,35,fish_caught.png,,Cold Lamprey
+2025-07-28 23:51:54,catch,36,,77,fish_caught.png,,
+2025-07-28 23:52:48,catch,38,,124,fish_caught.png,,Southern Cod
+2025-07-28 23:54:01,catch,40,,187,fish_caught.png,,Surgeonfish
+2025-07-28 23:54:39,catch,42,,214,treasure_caught.png,,Drowned Purple Fighter Jacket Wy
+2025-07-28 23:57:28,catch,44,,385,fish_caught.png,,Surgeonfish
+2025-07-28 23:58:59,catch,46,,469,fish_caught.png,,Butterflyfish
+2025-07-28 23:59:45,catch,48,,505,fish_caught.png,,Small Anchovy
+2025-07-29 00:00:53,catch,50,,562,fish_caught.png,,Golden 5 Butterflyfish
+2025-07-29 00:02:20,catch,52,,641,fish_caught.png,,Small Sculpin
+2025-07-29 00:03:09,catch,54,,675,fish_caught.png,,
+2025-07-29 00:04:00,catch,56,,718,fish_caught.png,,Northern Cod
